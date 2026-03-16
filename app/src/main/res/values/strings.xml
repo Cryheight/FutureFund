@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">FutureFund</string>
+    
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_retirement">Retirement</string>
+    <string name="nav_scenarios">Scenarios</string>
+    <string name="nav_invest">Invest</string>
+    <string name="nav_debt">Debt</string>
+    <string name="nav_house">House</string>
+    <string name="nav_settings">Settings</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="retirement_age_label">Estimated Retirement Age</string>
+    <string name="current_savings_label">Current Savings</string>
+    <string name="monthly_savings_label">Monthly Savings</string>
+    <string name="savings_rate_label">Savings Rate</string>
+    <string name="years_remaining_label">Years to Retirement</string>
+    <string name="projection_chart_title">Net Worth Projection</string>
+    
+    <!-- Retirement Calculator -->
+    <string name="retirement_title">Retirement Calculator</string>
+    <string name="current_age">Current Age</string>
+    <string name="current_savings">Current Savings ($)</string>
+    <string name="monthly_income">Monthly Income ($)</string>
+    <string name="monthly_expenses">Monthly Expenses ($)</string>
+    <string name="expected_return">Expected Annual Return (%)</string>
+    <string name="calculate">Calculate</string>
+    <string name="retirement_target">Retirement Target</string>
+    <string name="projected_net_worth">Projected Net Worth</string>
+    <string name="monthly_savings_calc">Monthly Savings</string>
+    
+    <!-- Scenarios -->
+    <string name="scenarios_title">Scenario Planner</string>
+    <string name="add_scenario">Add Scenario</string>
+    <string name="scenario_name">Scenario Name</string>
+    <string name="income_change">Income Change ($)</string>
+    <string name="expense_change">Expense Change ($)</string>
+    <string name="start_age">Start Age</string>
+    <string name="base_plan">Base Plan</string>
+    <string name="vs_base">vs Base</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    
+    <!-- Investment -->
+    <string name="invest_title">Investment Impact</string>
+    <string name="additional_investment">Additional Monthly Investment ($)</string>
+    <string name="expected_annual_return">Expected Annual Return (%)</string>
+    <string name="original_retirement">Original Retirement Age</string>
+    <string name="new_retirement">New Retirement Age</string>
+    <string name="time_saved">Time Saved</string>
+    
+    <!-- Debt -->
+    <string name="debt_title">Debt Planner</string>
+    <string name="total_debt">Total Debt ($)</string>
+    <string name="interest_rate">Interest Rate (%)</string>
+    <string name="monthly_payment">Monthly Payment ($)</string>
+    <string name="payoff_date">Payoff Date</string>
+    <string name="total_interest">Total Interest Paid</string>
+    <string name="months_to_payoff">Months to Payoff</string>
+    <string name="impact_on_retirement">Impact on Retirement</string>
+    
+    <!-- House -->
+    <string name="house_title">House Calculator</string>
+    <string name="house_price">House Price ($)</string>
+    <string name="down_payment_percent">Down Payment (%)</string>
+    <string name="mortgage_rate">Mortgage Interest Rate (%)</string>
+    <string name="mortgage_duration">Mortgage Duration (years)</string>
+    <string name="required_down_payment">Required Down Payment</string>
+    <string name="monthly_mortgage">Monthly Mortgage Payment</string>
+    <string name="without_house">Without House</string>
+    <string name="with_mortgage">With Mortgage</string>
+    <string name="retirement_delay">Retirement Delay</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="reset_data">Reset All Data</string>
+    <string name="about">About</string>
+    <string name="version">Version 1.0</string>
+    <string name="confirm_reset">Are you sure you want to reset all data?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    
+    <!-- Common -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="years">years</string>
+    <string name="months">months</string>
+</resources>

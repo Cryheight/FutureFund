@@ -1,0 +1,7 @@
+The gradle-wrapper.jar file needs to be downloaded from:
+https://services.gradle.org/distributions/gradle-8.2-bin.zip
+
+Or you can generate it by running:
+gradle wrapper --gradle-version 8.2
+
+Alternatively, Android Studio will automatically download the correct wrapper when you open the project.
